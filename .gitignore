@@ -5,3 +5,6 @@ dist/
 .film-build.*
 .npm-cache/
 .test-tools/
+
+.vercel
+.env*
