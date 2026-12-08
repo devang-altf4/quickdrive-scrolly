@@ -1,0 +1,5 @@
+{
+  "landscape": {"count": 478, "w": 1600, "h": 900, "chapterStarts": [0,96,192,287,383]},
+  "portrait": {"count": 478, "w": 720, "h": 1280, "chapterStarts": [0,96,192,287,383]},
+  "poster": "/film/poster.webp"
+}
